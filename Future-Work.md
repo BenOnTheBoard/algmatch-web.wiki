@@ -9,4 +9,4 @@ All of these algorithms have python implementations at the [Algmatch Python Pack
 
 # Issues
 
-The (issues)[https://github.com/BenOnTheBoard/individual-project/issues] tagged with 'wontfix'.
+The [issues](https://github.com/BenOnTheBoard/individual-project/issues) tagged with 'wontfix'.

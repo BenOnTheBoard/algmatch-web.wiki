@@ -1,3 +1,5 @@
+I hope that the extensive refactoring I've done makes this a much simpler process than it was before. You should be able to figure out how to do these steps very easily by using my SMT as an example in each case.
+
 1) create a config file in `src\app\algorithm-retrieval\algorithm-configs`
 2) make this available through the Algorithm Retrieval Service
     1) add it to `mapOfAvailableAlgorithms`
